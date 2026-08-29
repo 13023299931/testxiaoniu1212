@@ -8,7 +8,6 @@ import yaml
 
 import logging
 from excel import read_excel_value
-
 # 获取日志记录器对象
 logger = logging.getLogger(__name__)
 
